@@ -1,0 +1,135 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    height: 200vh;
+    margin: 0;
+    color: #fff;
+    
+    
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    
+}
+.header {
+    padding: 25px 0;
+    background: #000;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+ .logo {
+font-size: 22px;
+font-weight: 700;
+ }
+ .menu {
+    font-size: 16px;
+    cursor: pointer;
+ }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    margin-inline: 0.5rem;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+    
+
+.hero {
+    padding: 150px 0;
+background: white;
+position: relative;
+background-image: linear-gradient( to bottom, white ,   blue);
+}
+.hero-content {
+    width: 60%;
+
+}
+.hero-title {
+    font-size: 54px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #111;
+}
+.hero-subtext {
+    font-size: 20px; 
+    font-weight: 300;
+    max-width: 650px;
+    margin: 0 auto 40px auto;
+    line-height: 1.7;
+    color: black;
+}
+a {
+    padding: 12px 25px;
+    border: 2px solid #000;
+    background: #fff;
+    color: #000;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+a:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+.side-links {
+    list-style: none;
+    position: absolute;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #000;
+}
+.side-links li {
+    margin-bottom: 25px;
+    color: #000;
+}
+.side-links a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 15px;
+    letter-spacing: 1px;
+
+}
+
+.side-links a:hover {
+    color: white;
+}
+
+li {
+    list-style-type:none;
+}
+
+.aboutpage {
+   padding: 150px 0;
+background: white;
+position: relative;
+background-image: linear-gradient( to top, white ,   blue);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}  
+p {
+    font-size: 20px; 
+    font-weight: 300;
+    max-width: 650px;
+    line-height: 1.7;
+    color: black; 
+}
