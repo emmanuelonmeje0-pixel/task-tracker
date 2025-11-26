@@ -1,20 +1,31 @@
-const taskInput = document.getElementById("taskInput");
-const addBtn = document.getElementById("addBtn");
-const taskList = document.getElementById("taskList");
+let task = []
 
-addBtn.addEventListener("click", function() {
-    const taskText = taskInput.value.trim()
-   document.createElement("<li>");
 
-   if (taskText === "") {
-    alert("please type something");
-    return;
+class Task {
+    constructor (title, category, priority ) {
+        this.title = title;
+        this.category = category;
+        this.priority = priority;
+    }
+}
 
-   }
+const addBtn = document.getElementById("add-btn");
 
-   const li = document.createElement("li");
-   li.textContent = taskText;
-   taskList.appendChild(li);
-   taskInput.value = "";
+addBtn.addEventListener("click", () => {
+    console.log("button clicked")
+
+    const title = document.getElementById("task-Input").value;
+   console.log(title);
+
+   const category = document.getElementById("category").value;
+   console.log(category);
+    
+   const priority = document.getElementById("Priority").value;
+   console.log(priority);
+    
+    
+} )
    
-});
+ 
+  
+ 
