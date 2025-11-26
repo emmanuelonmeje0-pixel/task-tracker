@@ -2,14 +2,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: white;
     
 }
 
 body {
-    font-family: "Inter", sans-serif;
+    font-family: "playfair Display", serif;
     height: 200vh;
     margin: 0;
     color: #fff;
+    background-image:linear-gradient(to right, #0f2027, #2c5364, #00c6ff);
     
     
 }
@@ -17,17 +19,20 @@ body {
     width: 90%;
     max-width: 1200px;
     margin: auto;
+     font-family: "playfair Display", serif;
     
 }
 .header {
     padding: 25px 0;
-    background: #000;
+    background: inherit;
+    color: ;
 }
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: #fff;
+    text-decoration: none;
 }
  .logo {
 font-size: 22px;
@@ -43,9 +48,10 @@ nav a {
     font-weight: bold;
     font-size: 18px;
     margin-inline: 0.5rem;
+    text-decoration: none;
 }
 nav a:hover {
-    text-decoration: underline;
+text-decoration: none;
 }
 
     
@@ -54,7 +60,7 @@ nav a:hover {
     padding: 150px 0;
 background: white;
 position: relative;
-background-image: linear-gradient( to bottom, white ,   blue);
+ background-image:linear-gradient(to right, #0f2027, #2c5364, #00c6ff);
 }
 .hero-content {
     width: 60%;
@@ -98,6 +104,7 @@ a:hover {
     font-weight: 100;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: #000;
+    text-decoration: none;
 }
 .side-links li {
     margin-bottom: 25px;
@@ -116,20 +123,38 @@ a:hover {
 }
 
 li {
-    list-style-type:none;
+ 
+   font-size: 25px;
 }
 
-.aboutpage {
-   padding: 150px 0;
-background: white;
-position: relative;
-background-image: linear-gradient( to top, white ,   blue);
-font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}  
+.containerr {
+    backdrop-filter: blur(4px);
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1, h2, h3 {
+    font-family: "playfair Display", serif;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
 p {
-    font-size: 20px; 
+    font-family: "Inter", sans-serif;
     font-weight: 300;
-    max-width: 650px;
     line-height: 1.7;
-    color: black; 
+}
+.pmail a {
+    font-size: 20px;
+    background: none;
+    color: white;
+    border: none;
+    
+}
+.pmail a:hover {
+    opacity: 1;
+     text-decoration: underline;
 }

@@ -4,8 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TASK TRACKER</title>
+    <link rel="stylesheet" href="4style.css">
+     <link href="https://fonts.googleapis.com/css2?family=playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Task</h1>
-</body>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="task-tracker.html">Task Tracker</a>
+        <a href="about index.html">About</a>
+    </nav><br>
+    <div class="container2">
+        <header>
+            Task Tracker
+        </header><br>
+        <form class="task-form">
+            <input id="task-Input" type="text" placeholder="Task Title"><br>
+    
+            <input list="categories" id="category" placeholder="select or type..."/>
+            <datalist id="categories">
+                <option value="work"></option>
+                <option value="study"></option>
+                <option value="personal"></option>
+            </datalist>
+
+             <input list="Priorities" id="Priority" placeholder="select or type..."/>
+            <datalist id="Priorities">
+                <option value="High"></option>
+                <option value="Medium"></option>
+                <option value="Low"></option>
+            </datalist>
+            <button id="add-btn">Add Task</button><br>
+           <br>
+           <h2 class="filter">Filter by category:</h2>
+            <input list="All" id="all" placeholder="ALL"/>
+            <datalist id="All">
+                <option value="All"></option>
+                <option value="Work"></option>
+                <option value="Study"></option>
+                <option value="personal"></option>
+            </datalist>
+        </form>
+        
+       <br> <div class="task">
+             <div class="title"><b>Finish Project report</b></h3></div>
+             <div class="row">
+            <span class="category">Work</span>
+            <span class="priority">Medium</span></div>
+            </div>
+        </div>
+        
+          
+         
+           <br><div class="task2">
+             <div class="title2"><b>Read a book</b></h3></div>
+             <div class="row2">
+            <span class="category2">study</span>
+            <span class="priority2">Low</span></div>
+            </div>
+        </div>
+           
+
+          
+           <br> <div class="task3">
+             <div class="title3"><b>Buy groceries</b></h3></div>
+             <div class="row3">
+            <span class="category3">Personal</span>
+            <span class="priority3">High</span></div>
+            </div>
+        </div>
+        
+    
+    <div>
+       <br> <b>Footer:</b>&copy;2025 Task Tracker.
+     
+    </body>
+
 </html>
