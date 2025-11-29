@@ -25,7 +25,7 @@ body {
 .header {
     padding: 25px 0;
     background: inherit;
-    color: ;
+    
 }
 nav {
     display: flex;
@@ -34,11 +34,11 @@ nav {
     color: #fff;
     text-decoration: none;
 }
- .logo {
+.logo {
 font-size: 22px;
 font-weight: 700;
  }
- .menu {
+.menu {
     font-size: 16px;
     cursor: pointer;
  }

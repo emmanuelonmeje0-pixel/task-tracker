@@ -1,4 +1,4 @@
-let task = []
+let tasks = []
 
 
 class Task {
@@ -10,21 +10,72 @@ class Task {
 }
 
 const addBtn = document.getElementById("add-btn");
+const taskList = document.getElementById("taskList");
 
-addBtn.addEventListener("click", () => {
-    console.log("button clicked")
+addBtn.addEventListener("click", (event) => { 
+    event.preventDefault()
+    
 
     const title = document.getElementById("task-Input").value;
-   console.log(title);
+    const category = document.getElementById("category").value;
+    const priority = document.getElementById("Priority").value;
+   
 
-   const category = document.getElementById("category").value;
-   console.log(category);
+    const newTask = new Task(title, category, priority)
+    tasks.push(newTask); 
     
-   const priority = document.getElementById("Priority").value;
-   console.log(priority);
-    
-    
+    renderTask(title)
+   
 } )
+
+function renderTask(title) {
+    taskList.innerHtml = "";
+
+    for(let i = 0; i < tasks.length; i--) {
+        const task = tasks[i];
+        
+        if(task.title == title) {
+            const elem = document.createElement('div')
+           
+            elem.style.cssText = `
+                width: 16%;
+                background: ${task.priority === "High" 
+                                        ? "Red"
+                                        : task.priority === "Medium"
+                                            ? "Orange"
+                                            : "Blue"
+                
+                
+                };
+                border-radius: 5px;
+                padding-right: 450px;
+                padding-bottom: 20px;
+                padding-top: 15px;
+                font-size: 30px;
+                 
+            `
+            
+            
+              
+             
+              
+            
+
+            elem.innerHTML = `
+                <span class="title11">${task.title}</span><br>  
+               <span class="category11">${task.category}</span>
+             `
+            
+            taskList.appendChild(elem)
+        }
+
+        
+    
+    }
+}
+
+
+
    
  
   

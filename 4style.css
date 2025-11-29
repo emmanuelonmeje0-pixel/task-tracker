@@ -197,3 +197,27 @@ header {
  margin-bottom: 20px;
  
 }
+
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+}
+
+.title11 {
+   margin: 0 0 5px 0;
+    text-align: left;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.category11 {
+  margin: 0 120px 0 0;
+    text-align: left;
+    
+    
+ 
+}
