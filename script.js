@@ -21,24 +21,24 @@ addBtn.addEventListener("click", (event) => {
     const priority = document.getElementById("Priority").value;
    
 
-    const newTask = new Task(title, category, priority)
+    const newTask = new Task(title, category, priority);
     tasks.push(newTask); 
     
-    renderTask(title)
+    renderTask(title);
    
-} )
+} );
 
-function renderTask(title) {
+function renderTask(title)  {
     taskList.innerHtml = "";
 
-    for(let i = 0; i < tasks.length; i--) {
+    for(let i = 0; i < tasks.length; i++) {
         const task = tasks[i];
         
         if(task.title == title) {
-            const elem = document.createElement('div')
+            const elem = document.createElement("div")
            
             elem.style.cssText = `
-                width: 16%;
+                width: 19%;
                 background: ${task.priority === "High" 
                                         ? "Red"
                                         : task.priority === "Medium"
@@ -62,11 +62,11 @@ function renderTask(title) {
             
 
             elem.innerHTML = `
-                <span class="title11">${task.title}</span><br>  
+                <span class="title11">${task.title}</span>
                <span class="category11">${task.category}</span>
              `
             
-            taskList.appendChild(elem)
+            taskList.appendChild(elem);
         }
 
         

@@ -201,6 +201,7 @@ header {
 
 .wrapper {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   
@@ -217,6 +218,7 @@ header {
 .category11 {
   margin: 0 120px 0 0;
     text-align: left;
+  font-size: large;
     
     
  
